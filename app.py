@@ -38,7 +38,7 @@ with st.sidebar:
     - Suicidal  
     - Personality Disorder
     """)
-    st.info("Developed by **Anushka Rathore & Isha Rathore**")
+    st.info("Developed by **Anushka Rathore**")
 
 
 # Input section
